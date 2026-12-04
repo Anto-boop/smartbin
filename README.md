@@ -19,11 +19,11 @@ Proyecto de IoT y robótica hecho en equipo de 3 personas. Este repositorio cont
 
 ![Pinza triple diseñada en 3D](imagenes/smartbin-4.jpg)
 
-## Equipo
+## Mi parte
 
-Proyecto hecho entre 3 personas, y cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
+Este proyecto lo hicimos entre 3 personas, y cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
 
-**Antonia Moya:** diseñó el prototipo 3D en SketchUp y colaboró en el código del brazo y en el análisis de costos (costo estimado: $40.000 por unidad).
+Yo diseñé el prototipo 3D en SketchUp y colaboré en el código del brazo y en el análisis de costos (costo estimado: $40.000 por unidad).
 
 ## Tecnologías
 
