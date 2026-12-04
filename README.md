@@ -23,7 +23,7 @@ Proyecto de IoT y robótica hecho en equipo de 3 personas. Este repositorio cont
 
 Este proyecto lo hicimos entre 3 personas, y cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
 
-Yo diseñé el prototipo 3D en SketchUp y colaboré en el código del brazo y en el análisis de costos (costo estimado: $40.000 por unidad).
+Yo diseñé el prototipo 3D en SketchUp y colaboré en el código del brazo y en el análisis de costos (costo estimado: $40.000 por unidad en un lote de 20).
 
 ## Tecnologías
 
