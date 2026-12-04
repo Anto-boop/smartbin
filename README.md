@@ -4,7 +4,7 @@ Basurero para el hogar que detecta residuos livianos, como papeles y envoltorios
 
 Nació de una observación: las aspiradoras robot de hoy solo aspiran polvo, y la idea fue ir más allá, hacia un aparato que recoja cualquier residuo liviano.
 
-Proyecto de IoT y robótica hecho en equipo de 3 personas. Este repositorio contiene el código de control del brazo.
+Proyecto de IoT y robótica hecho en equipo de 3 personas. Este repositorio contiene el código de control del brazo, el prototipo en imágenes y la documentación básica.
 
 ![Render conceptual de SmartBin en una sala](imagenes/smartbin-1.jpg)
 
@@ -19,9 +19,11 @@ Proyecto de IoT y robótica hecho en equipo de 3 personas. Este repositorio cont
 
 ![Pinza triple diseñada en 3D](imagenes/smartbin-4.jpg)
 
-## Mi parte
+## Equipo
 
-Programé el control del brazo por Monitor Serial en el ESP32 (carpeta `brazo/`). El equipo diseñó el prototipo 3D en SketchUp, lo simuló en Tinkercad y analizó los costos (costo estimado: $40.000 por unidad).
+Proyecto hecho entre 3 personas, y cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
+
+**Antonia Moya:** diseñó el prototipo 3D en SketchUp y colaboró en el código del brazo y en el análisis de costos (costo estimado: $40.000 por unidad).
 
 ## Tecnologías
 
