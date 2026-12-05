@@ -75,8 +75,8 @@ Evita alimentar los 4 servos desde el pin 5V del ESP32 por USB. Puede reiniciar 
 Proyecto hecho entre 3 personas. Cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
 
 - [Antonia Moya](https://github.com/Anto-boop)
-- [Isidora Ramos](https://github.com/USUARIO)
-- [Cristopher Soriano](https://github.com/USUARIO)
+- [Isidora Ramos](https://github.com/isi4-4)
+- [Cristopher Soriano](https://github.com/Pelao380)
 
 Si un servo se mueve al revés, no cambies el cableado de energía. Ajusta los ángulos en el Monitor Serial o invierte los valores en el código.
 
