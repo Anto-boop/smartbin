@@ -69,6 +69,15 @@ Evita alimentar los 4 servos desde el pin 5V del ESP32 por USB. Puede reiniciar 
 - `c 80` mueve el codo a 80 grados.
 - `p 45` mueve la pinza a 45 grados.
 
+
+## Equipo
+
+Proyecto hecho entre 3 personas. Cada integrante colaboró en todas las partes: diseño, simulación, código y costos.
+
+- [Antonia Moya](https://github.com/Anto-boop)
+- [Isidora Ramos](https://github.com/USUARIO)
+- [Cristopher Soriano](https://github.com/USUARIO)
+
 Si un servo se mueve al revés, no cambies el cableado de energía. Ajusta los ángulos en el Monitor Serial o invierte los valores en el código.
 
 ## Portafolio
